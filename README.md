@@ -39,6 +39,6 @@ This project focuses on analyzing Superstore sales data to identify business tre
 The project provides insights into sales performance, profitability, customer segments, and regional trends to support data-driven business decisions.
 ## Dashboard Preview
 
-The Power BI dashboard provides an interactive visualization of sales and profitability.
+The Power BI dashboard provides an interactive visualization of Superstore sales performance, profitability, regional trends, customer segments, and product category insights.
 
-![Superstore Dashboard](Screenshot 2026-12-07 005330)
+![Superstore Dashboard](<Screenshot 2026-12-07 005330 (1).png>)
