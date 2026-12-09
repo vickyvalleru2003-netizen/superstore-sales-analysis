@@ -37,3 +37,6 @@ This project focuses on analyzing Superstore sales data to identify business tre
 
 ## Conclusion
 The project provides insights into sales performance, profitability, customer segments, and regional trends to support data-driven business decisions.
+## Dashboard Preview
+
+![Superstore Power BI Dashboard](dashboard.png)
