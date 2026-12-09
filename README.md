@@ -42,3 +42,20 @@ The project provides insights into sales performance, profitability, customer se
 The Power BI dashboard provides an interactive visualization of Superstore sales performance, profitability, regional trends, customer segments, and product category insights.
 
 ![Superstore Dashboard](<Screenshot 2026-12-07 005330 (1).png>)
+## Key Findings
+
+- Total Sales: $2.30 Million
+- Technology was the highest-selling category.
+- West region recorded the highest sales.
+- Consumer segment contributed the largest share of sales.
+- Technology generated the highest category profit.
+
+## Skills Demonstrated
+
+- Data Cleaning
+- Data Analysis
+- Excel Pivot Tables
+- SQL Querying
+- Power BI Dashboard Development
+- Data Visualization
+- Business Insights
